@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cartellera · CineLocal</title>
+  <meta name="description"
+    content="Tota la cartellera de CineLocal: clàssics, contemporanis, cicles i sessions educatives a Palma. Compra les teves entrades." />
+  <meta name="theme-color" content="#fafafa" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Limelight&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Archivo:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="wrap topbar__in">
+      <span class="tb-tag" data-ca="Més que un cine" data-es="Más que un cine">Més que un cine</span>
+      <a class="tb-hide-sm" href="tel:+34971205453">971 205 453</a>
+      <a class="tb-hide-sm" href="https://www.google.es/maps?q=CineLocal+Palma" target="_blank" rel="noopener"
+        data-ca="Ubicació · Palma" data-es="Ubicación · Palma">Ubicació · Palma</a>
+      <span class="spacer"></span>
+      <div class="topbar__social" aria-label="Xarxes socials">
+        <a href="https://www.instagram.com/cinelocal/" target="_blank" rel="noopener" aria-label="Instagram"><svg
+            viewBox="0 0 24 24">
+            <path
+              d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.3 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .3-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.3-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.3 2.2-.4C8.4 2.2 8.8 2.2 12 2.2Zm0 4.6a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4Zm0 1.8a3.4 3.4 0 1 1 0 6.8 3.4 3.4 0 0 1 0-6.8Zm5.4-.5a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0Z" />
+          </svg></a>
+        <a href="https://www.facebook.com/CineLocal" target="_blank" rel="noopener" aria-label="Facebook"><svg
+            viewBox="0 0 24 24">
+            <path
+              d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.2H7.4V13h2.3v8h3.8Z" />
+          </svg></a>
+        <a href="https://twitter.com/CineLocal" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24">
+            <path
+              d="M17.5 3h3.1l-6.8 7.8L21.8 21h-6.3l-4.9-6.4L4.9 21H1.8l7.3-8.3L2 3h6.4l4.4 5.9L17.5 3Zm-1.1 16.1h1.7L7.6 4.8H5.8L16.4 19.1Z" />
+          </svg></a>
+      </div>
+    </div>
+  </div>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="wrap site-header__in">
+      <a href="index.html" class="brand-logo" aria-label="CineLocal — inici">Cinelocal</a>
+      <nav class="nav" aria-label="Principal">
+        <a href="cartelera.html" aria-current="page" data-ca="Cartellera" data-es="Cartelera">Cartellera</a>
+        <a href="educativas.html" data-ca="Educatives" data-es="Educativas">Educatives</a>
+        <a href="eventos.html" data-ca="Esdeveniments" data-es="Eventos">Esdeveniments</a>
+        <a href="tarifas.html" data-ca="Tarifes" data-es="Tarifas">Tarifes</a>
+        <a href="socios.html" data-ca="Socis" data-es="Socios">Socis</a>
+        <a href="voluntariat.html" data-ca="Voluntariat" data-es="Voluntariado">Voluntariat</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang" role="group" aria-label="Idioma">
+          <button type="button" data-lang="ca" aria-pressed="true">CA</button>
+          <button type="button" data-lang="es" aria-pressed="false">ES</button>
+        </div>
+        <a href="socios.html" class="btn btn--solid header-cta" data-ca="Fer-me soci" data-es="Hazte socio">Fer-me
+          soci</a>
+        <button class="menu-toggle" aria-label="Obrir menú" aria-expanded="false"><svg viewBox="0 0 24 24">
+            <path d="M3 6h18M3 12h18M3 18h18" />
+          </svg></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mm-close" aria-label="Tancar menú"><svg viewBox="0 0 24 24">
+        <path d="M6 6l12 12M18 6L6 18" />
+      </svg></button>
+    <a href="cartelera.html" data-ca="Cartellera" data-es="Cartelera">Cartellera</a>
+    <a href="educativas.html" data-ca="Educatives" data-es="Educativas">Educatives</a>
+    <a href="eventos.html" data-ca="Esdeveniments" data-es="Eventos">Esdeveniments</a>
+    <a href="tarifas.html" data-ca="Tarifes" data-es="Tarifas">Tarifes</a>
+    <a href="socios.html" data-ca="Socis" data-es="Socios">Socis</a>
+    <a href="voluntariat.html" data-ca="Voluntariat" data-es="Voluntariado">Voluntariat</a>
+  </div>
+
+  <main>
+    <!-- PAGE HEAD -->
+    <section class="page-head">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Molla de pa"><a href="index.html" data-ca="Inici"
+            data-es="Inicio">Inici</a><span>/</span><span data-ca="Cartellera" data-es="Cartelera">Cartellera</span>
+        </nav>
+        <span class="eyebrow" data-ca="En cartellera" data-es="En cartelera">En cartellera</span>
+        <h1 data-ca="Tota la <em>cartellera</em>" data-es="Toda la <em>cartelera</em>">Tota la <em>cartellera</em></h1>
+        <p class="page-intro"
+          data-ca="El que projectem aquesta setmana, triat un per un. Clàssics, contemporanis i cicles especials."
+          data-es="Lo que proyectamos esta semana, elegido uno por uno. Clásicos, contemporáneos y ciclos especiales.">
+          El que projectem aquesta setmana, triat un per un. Clàssics, contemporanis i cicles especials.</p>
+      </div>
+    </section>
+
+    <!-- NOW SHOWING GRID -->
+    <section class="section">
+      <div class="wrap">
+        <div class="cartelera__head r" style="margin-bottom:2.2rem">
+          <h2 class="section-title" style="font-size:clamp(1.4rem,1.1rem+1.2vw,2rem)" data-ca="Novetats a CineLocal"
+            data-es="Novedades en CineLocal">Novetats a CineLocal</h2>
+        </div>
+
+        <div class="film-grid r">
+          <article class="film">
+            <a href="https://www.reservaentradas.com/entrada/palma-de-mallorca/cinelocal/dos-dias/" target="_blank"
+              rel="noopener" class="film__poster"><img src="assets/posters/07-dos-dias.jpg"
+                alt="Cartell de Dos días, de Gonzaga Manso" loading="lazy" /><span class="film__show"><span
+                  class="film__time">17:10</span><span class="film__room">Sala 3</span></span></a>
+            <div class="film__meta">
+              <h3 class="film__title">Dos días</h3>
+              <p class="film__dir">Gonzaga Manso · 2026</p>
+            </div>
+          </article>
+          <article class="film">
+            <a href="https://www.reservaentradas.com/entrada/palma-de-mallorca/cinelocal/movida-celestial/"
+              target="_blank" rel="noopener" class="film__poster"><img src="assets/posters/06-movida-celestial.jpg"
+                alt="Cartell de Movida Celestial, d'Aziz Ansari" loading="lazy" /><span class="film__show"><span
+                  class="film__time">17:15</span><span class="film__room">Sala 4</span></span></a>
+            <div class="film__meta">
+              <h3 class="film__title">Movida Celestial</h3>
+              <p class="film__dir">Aziz Ansari · 2026</p>
+            </div>
+          </article>
+          <article class="film">
+            <a href="https://www.reservaentradas.com/entrada/palma-de-mallorca/cinelocal/love-me-tender/"
+              target="_blank" rel="noopener" class="film__poster"><img src="assets/posters/03-love-me-tender.jpg"
+                alt="Cartell de Love Me Tender, d'Anna Cazenave Cambet" loading="lazy" /><span class="film__show"><span
+                  class="film__time">18:55</span><span class="film__room">Sala 2</span></span></a>
+            <div class="film__meta">
+              <h3 class="film__title">Love Me Tender</h3>
+              <p class="film__dir">Anna Cazenave Cambet · 2025</p>
+            </div>
+          </article>
+          <article class="film">
+            <a href="https://www.reservaentradas.com/entrada/palma-de-mallorca/cinelocal/la-chica-del-coro/"
+              target="_blank" rel="noopener" class="film__poster"><img src="assets/posters/02-la-chica-del-coro.jpg"
+                alt="Cartell de La chica del coro, d'Urška Djukić" loading="lazy" /><span class="film__show"><span
+                  class="film__time">19:10</span><span class="film__room">Sala 4</span></span></a>
+            <div class="film__meta">
+              <h3 class="film__title">La chica del coro</h3>
+              <p class="film__dir">Urška Djukić · 2026</p>
+            </div>
+          </article>
+          <article class="film">
+            <a href="https://www.reservaentradas.com/entrada/palma-de-mallorca/cinelocal/jugada-maestra/"
+              target="_blank" rel="noopener" class="film__poster"><img src="assets/posters/01-jugada-maestra.jpg"
+                alt="Cartell de Jugada Maestra" loading="lazy" /><span class="film__show"><span
+                  class="film__time">21:00</span><span class="film__room">Sala 4</span></span></a>
+            <div class="film__meta">
+              <h3 class="film__title">Jugada Maestra</h3>
+              <p class="film__dir">2026</p>
+            </div>
+          </article>
+          <article class="film">
+            <a href="https://www.reservaentradas.com/entrada/palma-de-mallorca/cinelocal/la-fada-de-les-estacions/"
+              target="_blank" rel="noopener" class="film__poster"><img
+                src="assets/posters/00-la-fada-de-les-estacions.png"
+                alt="Cartell de La fada de les estacions, d'Arnaud Demuynck" loading="lazy" /><span
+                class="film__show"><span class="film__time">11:00</span><span class="film__room">Sala
+                  2</span></span></a>
+            <div class="film__meta">
+              <h3 class="film__title">La fada de les estacions</h3>
+              <p class="film__dir">Arnaud Demuynck · 2021</p><span class="film__tag" data-ca="Famílies"
+                data-es="Familias">Famílies</span>
+            </div>
+          </article>
+          <article class="film">
+            <a href="https://www.reservaentradas.com/entrada/palma-de-mallorca/cinelocal/the-drama/" target="_blank"
+              rel="noopener" class="film__poster"><img src="assets/posters/04-drama.png"
+                alt="Cartell de The Drama, de Kristoffer Borgli" loading="lazy" /><span class="film__show"><span
+                  class="film__time">11:05</span><span class="film__room">Sala 1 · 4K</span></span></a>
+            <div class="film__meta">
+              <h3 class="film__title">The Drama</h3>
+              <p class="film__dir">Kristoffer Borgli · 2026</p>
+            </div>
+          </article>
+          <article class="film">
+            <a href="https://www.reservaentradas.com/entrada/palma-de-mallorca/cinelocal/corredora/" target="_blank"
+              rel="noopener" class="film__poster"><img src="assets/posters/05-corredora.png"
+                alt="Cartell de Corredora, de Laura García Alonso" loading="lazy" /><span class="film__show"><span
+                  class="film__time">11:10</span><span class="film__room">Sala 3</span></span></a>
+            <div class="film__meta">
+              <h3 class="film__title">Corredora</h3>
+              <p class="film__dir">Laura García Alonso · 2026</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALSO SHOWING -->
+    <section class="section section--grey">
+      <div class="wrap">
+        <div class="section__head r">
+          <span class="eyebrow" data-ca="També aquests dies" data-es="También estos días">També aquests dies</span>
+          <h2 data-ca="Encara a la <em>cartellera</em>" data-es="Todavía en <em>cartelera</em>">Encara a la
+            <em>cartellera</em>
+          </h2>
+          <p data-ca="Estrenes recents i pel·lícules que continuen en pantalla."
+            data-es="Estrenos recientes y películas que siguen en pantalla.">
+            Estrenes recents i pel·lícules que continuen en pantalla.</p>
+        </div>
+        <div class="poster-wall r">
+          <a class="pw-item" href="https://www.cinelocal.org/es/pelicula/encuentros-en-la-tercera-fase" target="_blank"
+            rel="noopener"><img src="assets/posters/08-encuentros-en-la-tercera-fase.png"
+              alt="Cartell d'Encuentros en la tercera fase, de Steven Spielberg" loading="lazy" />
+            <div class="pw-cap">
+              <h3>Encuentros en la tercera fase</h3><span class="y">Steven Spielberg · 1977</span>
+            </div>
+          </a>
+          <a class="pw-item" href="https://www.cinelocal.org/es/pelicula/los-ilusos-1313" target="_blank"
+            rel="noopener"><img src="assets/posters/09-los-ilusos-1313.jpg" alt="Cartell de Los ilusos 13+13"
+              loading="lazy" />
+            <div class="pw-cap">
+              <h3>Los ilusos 13+13</h3><span class="y">2026</span>
+            </div>
+          </a>
+          <a class="pw-item" href="https://www.cinelocal.org/es/pelicula/rebuilding" target="_blank"
+            rel="noopener"><img src="assets/posters/11-rebuilding.jpg" alt="Cartell de Rebuilding" loading="lazy" />
+            <div class="pw-cap">
+              <h3>Rebuilding</h3><span class="y">2025</span>
+            </div>
+          </a>
+          <a class="pw-item" href="https://www.cinelocal.org/es/pelicula/eleonora-duse-la-divina" target="_blank"
+            rel="noopener"><img src="assets/posters/13-eleonora-duse-la-divina.jpg"
+              alt="Cartell d'Eleonora Duse, la divina" loading="lazy" />
+            <div class="pw-cap">
+              <h3>Eleonora Duse, la divina</h3><span class="y">2025</span>
+            </div>
+          </a>
+          <a class="pw-item" href="https://www.cinelocal.org/es/pelicula/caso-137" target="_blank" rel="noopener"><img
+              src="assets/posters/14-caso-137.jpg" alt="Cartell de Caso 137" loading="lazy" />
+            <div class="pw-cap">
+              <h3>Caso 137</h3><span class="y">2025</span>
+            </div>
+          </a>
+          <a class="pw-item" href="https://www.cinelocal.org/es/pelicula/viva" target="_blank" rel="noopener"><img
+              src="assets/posters/15-viva.jpg" alt="Cartell de Viva" loading="lazy" />
+            <div class="pw-cap">
+              <h3>Viva</h3><span class="y">2025</span>
+            </div>
+          </a>
+          <a class="pw-item" href="https://www.cinelocal.org/es/pelicula/letras-robadas" target="_blank"
+            rel="noopener"><img src="assets/posters/16-letras-robadas.jpg" alt="Cartell de Letras Robadas"
+              loading="lazy" />
+            <div class="pw-cap">
+              <h3>Letras Robadas</h3><span class="y">2025</span>
+            </div>
+          </a>
+          <a class="pw-item" href="https://www.cinelocal.org/es/pelicula/nino" target="_blank" rel="noopener"><img
+              src="assets/posters/17-nino.jpg" alt="Cartell de Nino" loading="lazy" />
+            <div class="pw-cap">
+              <h3>Nino</h3><span class="y">2025</span>
+            </div>
+          </a>
+          <a class="pw-item" href="https://www.cinelocal.org/es/pelicula/gen_" target="_blank" rel="noopener"><img
+              src="assets/posters/18-gen_.jpg" alt="Cartell de GEN_" loading="lazy" />
+            <div class="pw-cap">
+              <h3>GEN_</h3><span class="y">2025</span>
+            </div>
+          </a>
+          <a class="pw-item" href="https://www.cinelocal.org/es/pelicula/cosas-que-no-olvidare" target="_blank"
+            rel="noopener"><img src="assets/posters/19-cosas-que-no-olvidare.jpg" alt="Cartell de Cosas que no olvidaré"
+              loading="lazy" />
+            <div class="pw-cap">
+              <h3>Cosas que no olvidaré</h3><span class="y">2025</span>
+            </div>
+          </a>
+          <a class="pw-item" href="https://www.cinelocal.org/es/pelicula/el-dia-de-la-revelacion" target="_blank"
+            rel="noopener"><img src="assets/posters/12-el-dia-de-la-revelacion.png"
+              alt="Cartell d'El día de la revelación" loading="lazy" />
+            <div class="pw-cap">
+              <h3>El día de la revelación</h3><span class="y">2025</span>
+            </div>
+          </a>
+          <a class="pw-item" href="https://www.cinelocal.org/es/pelicula/backrooms" target="_blank" rel="noopener"><img
+              src="assets/posters/10-backrooms.png" alt="Cartell de Backrooms" loading="lazy" />
+            <div class="pw-cap">
+              <h3>Backrooms</h3><span class="y">2025</span>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter on-ink">
+      <div class="wrap newsletter__in r">
+        <div>
+          <span class="eyebrow">Newsletter</span>
+          <h2 data-ca="Mantinguem el <em>contacte</em>" data-es="Sigamos en <em>contacto</em>">Mantinguem el
+            <em>contacte</em>
+          </h2>
+          <p data-ca="Un pic al mes t'enviam el que projectam: novetats, clàssics i sessions especials."
+            data-es="Una vez al mes te enviamos lo que proyectamos: estrenos, clásicos y sesiones especiales.">
+            Un pic al mes t'enviam el que projectam: novetats, clàssics i sessions especials.</p>
+        </div>
+        <div>
+          <form class="news-form" novalidate>
+            <input type="email" required autocomplete="email" aria-label="Correu electrònic"
+              placeholder="El teu correu electrònic" data-ph-ca="El teu correu electrònic"
+              data-ph-es="Tu correo electrónico" />
+            <button class="btn btn--solid" type="submit" data-ca="Apunta-m'hi" data-es="Apúntame">Apunta-m'hi</button>
+          </form>
+          <p class="news-note" data-ca="Et pots donar de baixa quan vulguis."
+            data-es="Puedes darte de baja cuando quieras.">Et pots donar de baixa quan vulguis.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="index.html" class="logo" aria-label="CineLocal">Cinelocal</a>
+          <p data-ca="El cinema independent de Palma. Cinema que importa, obert a tothom."
+            data-es="El cine independiente de Palma. Cine que importa, abierto a todos.">El cinema independent de Palma.
+            Cinema que importa, obert a tothom.</p>
+        </div>
+        <div>
+          <h4 data-ca="Visita'ns" data-es="Visítanos">Visita'ns</h4>
+          <ul>
+            <li>
+              <address>Centro<br>Palma</address>
+            </li>
+            <li><a href="https://www.google.es/maps?q=CineLocal+Palma" target="_blank" rel="noopener"
+                data-ca="Com arribar-hi →" data-es="Cómo llegar →">Com arribar-hi →</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-ca="Contacte" data-es="Contacto">Contacte</h4>
+          <ul>
+            <li><a href="tel:+34971205453">971 205 453</a></li>
+            <li><a href="mailto:info@cinelocal.org">info@cinelocal.org</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-ca="Segueix-nos" data-es="Síguenos">Segueix-nos</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/cinelocal/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.facebook.com/CineLocal" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://twitter.com/CineLocal" target="_blank" rel="noopener">X (Twitter)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 CineLocal · <span data-ca="Associació sense ànim de lucre"
+            data-es="Asociación sin ánimo de lucro">Associació sense ànim de lucre</span></span>
+        <span class="marquee" style="font-size:.78rem;color:var(--brown);letter-spacing:.18em">Cinema que importa</span>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+
+</html>

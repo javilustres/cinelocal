@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarifes · CineLocal</title>
+  <meta name="description" content="Tarifes i preus de CineLocal: entrada general, reduïda, socis, matinals i abonaments. Preus clars, sense lletra petita. Cinema independent a Palma." />
+  <meta name="theme-color" content="#fafafa" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Limelight&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="wrap topbar__in">
+      <span class="tb-tag" data-ca="Més que un cine" data-es="Más que un cine">Més que un cine</span>
+      <a class="tb-hide-sm" href="tel:+34971205453">971 205 453</a>
+      <a class="tb-hide-sm" href="https://www.google.es/maps?q=CineLocal+Palma" target="_blank" rel="noopener" data-ca="Ubicació · Palma" data-es="Ubicación · Palma">Ubicació · Palma</a>
+      <span class="spacer"></span>
+      <div class="topbar__social" aria-label="Xarxes socials">
+        <a href="https://www.instagram.com/cinelocal/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.3 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .3-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.3-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.3 2.2-.4C8.4 2.2 8.8 2.2 12 2.2Zm0 4.6a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4Zm0 1.8a3.4 3.4 0 1 1 0 6.8 3.4 3.4 0 0 1 0-6.8Zm5.4-.5a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0Z"/></svg></a>
+        <a href="https://www.facebook.com/CineLocal" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.2H7.4V13h2.3v8h3.8Z"/></svg></a>
+        <a href="https://twitter.com/CineLocal" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.5 3h3.1l-6.8 7.8L21.8 21h-6.3l-4.9-6.4L4.9 21H1.8l7.3-8.3L2 3h6.4l4.4 5.9L17.5 3Zm-1.1 16.1h1.7L7.6 4.8H5.8L16.4 19.1Z"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="wrap site-header__in">
+      <a href="index.html" class="brand-logo" aria-label="CineLocal — inici">Cinelocal</a>
+      <nav class="nav" aria-label="Principal">
+        <a href="cartelera.html" data-ca="Cartellera" data-es="Cartelera">Cartellera</a>
+        <a href="educativas.html" data-ca="Educatives" data-es="Educativas">Educatives</a>
+        <a href="eventos.html" data-ca="Esdeveniments" data-es="Eventos">Esdeveniments</a>
+        <a href="tarifas.html" aria-current="page" data-ca="Tarifes" data-es="Tarifas">Tarifes</a>
+        <a href="socios.html" data-ca="Socis" data-es="Socios">Socis</a>
+        <a href="voluntariat.html" data-ca="Voluntariat" data-es="Voluntariado">Voluntariat</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang" role="group" aria-label="Idioma">
+          <button type="button" data-lang="ca" aria-pressed="true">CA</button>
+          <button type="button" data-lang="es" aria-pressed="false">ES</button>
+        </div>
+        <a href="socios.html" class="btn btn--solid header-cta" data-ca="Fer-me soci" data-es="Hazte socio">Fer-me soci</a>
+        <button class="menu-toggle" aria-label="Obrir menú" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mm-close" aria-label="Tancar menú"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <a href="cartelera.html" data-ca="Cartellera" data-es="Cartelera">Cartellera</a>
+    <a href="educativas.html" data-ca="Educatives" data-es="Educativas">Educatives</a>
+    <a href="eventos.html" data-ca="Esdeveniments" data-es="Eventos">Esdeveniments</a>
+    <a href="tarifas.html" data-ca="Tarifes" data-es="Tarifas">Tarifes</a>
+    <a href="socios.html" data-ca="Socis" data-es="Socios">Socis</a>
+    <a href="voluntariat.html" data-ca="Voluntariat" data-es="Voluntariado">Voluntariat</a>
+  </div>
+
+  <main>
+    <section class="page-head">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Molla de pa"><a href="index.html" data-ca="Inici" data-es="Inicio">Inici</a><span>/</span><span data-ca="Tarifes" data-es="Tarifas">Tarifes</span></nav>
+        <span class="eyebrow" data-ca="Preus clars" data-es="Precios claros">Preus clars</span>
+        <h1 data-ca="<em>Tarifes</em>" data-es="<em>Tarifas</em>"><em>Tarifes</em></h1>
+        <p class="page-intro" data-ca="Sense lletra petita. El cinema ha de ser per a tothom, i el preu no hi pot ser la barrera. Aquí tens el que costa una sessió." data-es="Sin letra pequeña. El cine debe ser para todos, y el precio no puede ser la barrera. Aquí tienes lo que cuesta una sesión.">Sense lletra petita. El cinema ha de ser per a tothom, i el preu no hi pot ser la barrera. Aquí tens el que costa una sessió.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap" style="max-width:880px;margin-inline:auto">
+        <div class="section__head r">
+          <span class="eyebrow" data-ca="Entrades" data-es="Entradas">Entrades</span>
+          <h2 data-ca="Una <em>sessió</em>" data-es="Una <em>sesión</em>">Una <em>sessió</em></h2>
+        </div>
+        <div class="rows r">
+          <div class="row"><div class="row__label" data-ca="Entrada general" data-es="Entrada general">Entrada general</div><div class="row__value">7,50 <span class="unit">€</span></div></div>
+          <div class="row"><div class="row__label">Entrada reduïda <small data-ca="Estudiants · aturats · +65 · família nombrosa" data-es="Estudiantes · parados · +65 · familia numerosa">Estudiants · aturats · +65 · família nombrosa</small></div><div class="row__value">6,00 <span class="unit">€</span></div></div>
+          <div class="row row--accent"><div class="row__label" data-ca="Socis de CineLocal" data-es="Socios de CineLocal">Socis de CineLocal</div><div class="row__value">4,50 <span class="unit">€</span></div></div>
+          <div class="row"><div class="row__label" data-ca="Dimecres de l'espectador" data-es="Miércoles del espectador">Dimecres de l'espectador</div><div class="row__value">5,50 <span class="unit">€</span></div></div>
+          <div class="row"><div class="row__label" data-ca="Sessió matinal i famílies" data-es="Sesión matinal y familias">Sessió matinal i famílies</div><div class="row__value">5,00 <span class="unit">€</span></div></div>
+          <div class="row"><div class="row__label" data-ca="Menors de 12 anys" data-es="Menores de 12 años">Menors de 12 anys</div><div class="row__value">4,00 <span class="unit">€</span></div></div>
+        </div>
+
+        <div class="section__head r" style="margin-top:3.2rem">
+          <span class="eyebrow" data-ca="Abonaments i grups" data-es="Abonos y grupos">Abonaments i grups</span>
+          <h2 data-ca="Vine més <em>sovint</em>" data-es="Ven más <em>a menudo</em>">Vine més <em>sovint</em></h2>
+        </div>
+        <div class="rows r">
+          <div class="row"><div class="row__label" data-ca="Abonament 10 sessions" data-es="Abono 10 sesiones">Abonament 10 sessions</div><div class="row__value">55,00 <span class="unit">€</span></div></div>
+          <div class="row"><div class="row__label">Grups i escoles <small data-ca="A partir de 15 persones" data-es="A partir de 15 personas">A partir de 15 persones</small></div><div class="row__value" data-ca="a consultar" data-es="a consultar">a consultar</div></div>
+          <div class="row row--accent"><div class="row__label" data-ca="Quota de soci" data-es="Cuota de socio"><span data-ca="Quota de soci" data-es="Cuota de socio">Quota de soci</span> <small data-ca="anual · veure pàgina de socis" data-es="anual · ver página de socios">anual · veure pàgina de socis</small></div><div class="row__value" data-ca="des de 30 <span class='unit'>€/any</span>" data-es="desde 30 <span class='unit'>€/año</span>">des de 30 <span class="unit">€/any</span></div></div>
+        </div>
+        <p style="font-family:var(--meta);font-size:.8rem;color:var(--ink-mute);margin-top:1rem" data-ca="Preus d'exemple, pendents de confirmar amb les tarifes oficials de CineLocal." data-es="Precios de ejemplo, pendientes de confirmar con las tarifas oficiales de CineLocal.">Preus d'exemple, pendents de confirmar amb les tarifes oficials de CineLocal.</p>
+      </div>
+    </section>
+
+    <section class="section section--grey">
+      <div class="wrap">
+        <div class="section__head r">
+          <span class="eyebrow" data-ca="Ajudes i descomptes" data-es="Ayudas y descuentos">Ajudes i descomptes</span>
+          <h2 data-ca="Formes de venir per <em>menys</em>" data-es="Formas de venir por <em>menos</em>">Formes de venir per <em>menys</em></h2>
+        </div>
+        <div class="cols cols--3 r">
+          <div class="block">
+            <span class="num">01</span>
+            <h3>Bono Cultural Joven</h3>
+            <p data-ca="Si tens 18 anys, pots fer servir el Bono Cultural Joven per a les teves entrades. Acceptat a taquilla." data-es="Si tienes 18 años, puedes usar el Bono Cultural Joven para tus entradas. Aceptado en taquilla.">Si tens 18 anys, pots fer servir el Bono Cultural Joven per a les teves entrades. Acceptat a taquilla.</p>
+          </div>
+          <div class="block">
+            <span class="num">02</span>
+            <h3>Cine Senior</h3>
+            <p data-ca="Programa de cinema per a majors a preu reduït. Consulta els dies i les sessions adherides." data-es="Programa de cine para mayores a precio reducido. Consulta los días y las sesiones adheridas.">Programa de cinema per a majors a preu reduït. Consulta els dies i les sessions adherides.</p>
+          </div>
+          <div class="block">
+            <span class="num">03</span>
+            <h3 data-ca="Fes-te soci" data-es="Hazte socio">Fes-te soci</h3>
+            <p data-ca="La manera més barata de venir sovint, i la que fa possible tota la resta. " data-es="La forma más barata de venir a menudo, y la que hace posible todo lo demás. ">La manera més barata de venir sovint, i la que fa possible tota la resta. <a class="inline" href="socios.html" data-ca="Saber-ne més" data-es="Saber más">Saber-ne més</a>.</p>
+          </div>
+        </div>
+        <div class="callout r" style="margin-top:3rem">
+          <div>
+            <h3 data-ca="Vine quan vulguis, paga menys sempre" data-es="Ven cuando quieras, paga menos siempre">Vine quan vulguis, paga menys sempre</h3>
+            <p data-ca="Els socis tenen l'entrada més barata tot l'any, i decideixen què es projecta." data-es="Los socios tienen la entrada más barata todo el año, y deciden qué se proyecta.">Els socis tenen l'entrada més barata tot l'any, i decideixen què es projecta.</p>
+          </div>
+          <a class="btn btn--solid" href="socios.html" data-ca="Fer-me soci <span class='arrow'>→</span>" data-es="Hazte socio <span class='arrow'>→</span>">Fer-me soci <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="index.html" class="logo" aria-label="CineLocal">Cinelocal</a>
+          <p data-ca="El cinema independent de Palma. Cinema que importa, obert a tothom." data-es="El cine independiente de Palma. Cine que importa, abierto a todos.">El cinema independent de Palma. Cinema que importa, obert a tothom.</p>
+        </div>
+        <div>
+          <h4 data-ca="Visita'ns" data-es="Visítanos">Visita'ns</h4>
+          <ul>
+            <li><address>Centro<br>Palma</address></li>
+            <li><a href="https://www.google.es/maps?q=CineLocal+Palma" target="_blank" rel="noopener" data-ca="Com arribar-hi →" data-es="Cómo llegar →">Com arribar-hi →</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-ca="Contacte" data-es="Contacto">Contacte</h4>
+          <ul>
+            <li><a href="tel:+34971205453">971 205 453</a></li>
+            <li><a href="mailto:info@cinelocal.org">info@cinelocal.org</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-ca="Segueix-nos" data-es="Síguenos">Segueix-nos</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/cinelocal/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.facebook.com/CineLocal" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://twitter.com/CineLocal" target="_blank" rel="noopener">X (Twitter)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 CineLocal · <span data-ca="Associació sense ànim de lucre" data-es="Asociación sin ánimo de lucro">Associació sense ànim de lucre</span></span>
+        <span class="marquee" style="font-size:.78rem;color:var(--brown);letter-spacing:.18em">Cinema que importa</span>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
